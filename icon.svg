@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Icono de la app: el castillo rosa (de aquí salen icon-192.png e icon-512.png) -->
+  <defs>
+    <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb8db"/>
+      <stop offset="1" stop-color="#ffe9f4"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#cielo)"/>
+  <g transform="translate(121 92) scale(1.35)">
+    <path d="M39 36 V18 M161 36 V18 M100 22 V4" stroke="#b0195e" stroke-width="2.5"/>
+    <path d="M39 18 L54 23 L39 28 Z M161 18 L176 23 L161 28 Z M100 4 L116 9 L100 14 Z" fill="#ff5fa8"/>
+    <rect x="16" y="98" width="46" height="128" rx="8" fill="#ff9fcd"/>
+    <rect x="138" y="98" width="46" height="128" rx="8" fill="#ff9fcd"/>
+    <path d="M10 104 L39 36 L68 104 Z M132 104 L161 36 L190 104 Z" fill="#b98bff"/>
+    <path d="M31 168 V156 A8 8 0 0 1 47 156 V168 Z M153 168 V156 A8 8 0 0 1 169 156 V168 Z" fill="#fff6fb"/>
+    <rect x="48" y="124" width="104" height="102" fill="#ffc4e1"/>
+    <path d="M48 124 H152 V132 Q145.5 142 139 132 Q132.5 142 126 132 Q119.5 142 113 132 Q106.5 142 100 132 Q93.5 142 87 132 Q80.5 142 74 132 Q67.5 142 61 132 Q54.5 142 48 132 Z" fill="#fff"/>
+    <rect x="72" y="76" width="56" height="70" rx="8" fill="#ff7fbe"/>
+    <path d="M62 82 L100 22 L138 82 Z" fill="#9a6bff"/>
+    <path d="M100 124 C86 114 90 100 100 107 C110 100 114 114 100 124 Z" fill="#fff"/>
+    <path d="M84 226 V192 A16 16 0 0 1 116 192 V226 Z" fill="#b0195e"/>
+  </g>
+</svg>

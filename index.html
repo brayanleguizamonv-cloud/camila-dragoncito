@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#ff5fa8">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Camila y el Dragoncito">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Camila y el Dragoncito</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- INICIO: elegir 1 o 2 jugadores -->
+<main id="inicio" class="pantalla">
+  <h1 id="titulo" class="pegatina"></h1>
+  <canvas id="vista" aria-hidden="true"></canvas>
+  <div class="modos">
+    <button class="boton-grande" data-modo="1">👑 1 JUGADOR</button>
+    <button class="boton-grande lila" data-modo="2">👑🐉 2 JUGADORES</button>
+  </div>
+  <button id="btn-voz" class="boton-voz"></button>
+</main>
+
+<!-- CAMINO DE NIVELES -->
+<section id="camino" class="pantalla" hidden>
+  <canvas id="camino-fondo" aria-hidden="true"></canvas>
+  <header class="barra">
+    <button id="btn-camino-casa" class="redondo" aria-label="Volver al inicio">🏠</button>
+    <h2 class="pegatina">EL CAMINO AL CASTILLO</h2>
+    <p id="camino-estrellas" class="contador"></p>
+  </header>
+  <div id="camino-mapa"></div>
+</section>
+
+<!-- JUEGO: el nivel ocupa toda la pantalla -->
+<section id="juego" class="pantalla" hidden>
+  <div id="lienzo"></div>
+  <header class="barra hud">
+    <button id="btn-nivel-casa" class="redondo" aria-label="Volver al camino">🗺️</button>
+    <button id="btn-reiniciar" class="redondo" aria-label="Empezar el nivel otra vez">↺</button>
+    <h2 id="nombre-nivel" class="pegatina"></h2>
+    <p id="gemas" class="contador" aria-label="Gemas"></p>
+    <button id="btn-oir" class="redondo" aria-label="Escuchar otra vez">🔊</button>
+  </header>
+  <div id="mandos"></div>
+</section>
+
+<!-- RETO de la puerta mágica -->
+<div id="reto" class="capa" hidden>
+  <div class="tarjeta">
+    <button id="reto-oir" class="redondo" aria-label="Escuchar otra vez">🔊</button>
+    <p id="reto-pregunta"></p>
+    <div id="reto-dibujo"></div>
+    <div id="reto-opciones"></div>
+  </div>
+</div>
+
+<!-- PREMIO al pasar un nivel -->
+<div id="premio" class="capa" hidden>
+  <div class="estrella">⭐</div>
+  <p id="premio-texto" class="pegatina"></p>
+  <div class="botones">
+    <button id="btn-otra">↺<span>OTRA VEZ</span></button>
+    <button id="btn-siguiente">▶<span>SIGUIENTE</span></button>
+    <button id="btn-camino">🗺️<span>CAMINO</span></button>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/dibujo.js"></script>
+<script src="js/niveles.js"></script>
+<script src="js/retos.js"></script>
+<script src="js/juego.js"></script>
+</body>
+</html>
