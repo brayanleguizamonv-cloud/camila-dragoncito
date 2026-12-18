@@ -1,10 +1,10 @@
 {
+  "id": "camila-dragoncito",
   "name": "Camila y el Dragoncito",
   "short_name": "Camila",
   "start_url": "./",
   "scope": "./",
-  "display": "fullscreen",
-  "orientation": "landscape",
+  "display": "standalone",
   "background_color": "#ffd9ec",
   "theme_color": "#ff5fa8",
   "icons": [
